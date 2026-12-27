@@ -1,6 +1,6 @@
 [
     {
-      "eventName": "Arrow Valley",
+      "eventName": "ArrowValley",
       "date": "2026-12-26",
       "position": 63,
       "time": "21:20"
@@ -30,7 +30,7 @@
       "time": "24:03"
     },
     {
-      "eventName": "Bramshall Road",
+      "eventName": "BramshallRoad",
       "date": "2026-10-31",
       "position": 25,
       "time": "23:54"
@@ -72,7 +72,7 @@
       "time": "24:20"
     },
     {
-      "eventName": "Arrow Valley",
+      "eventName": "ArrowValley",
       "date": "2026-08-22",
       "position": 77,
       "time": "22:47"
@@ -96,7 +96,7 @@
       "time": "23:12"
     },
     {
-      "eventName": "Woodhouse Moor",
+      "eventName": "WoodhouseMoor",
       "date": "2026-07-11",
       "position": 47,
       "time": "21:20"
